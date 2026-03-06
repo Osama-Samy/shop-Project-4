@@ -1,0 +1,243 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  padding: 15px;
+  background-color: #ffffff;
+}
+
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-outline-danger.favorite-btn.active {
+  background-color: #dc3545;
+  color: white;
+}
+
+#cartItems,
+#favoritesList {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #dee2e6;
+  background-color: #fff;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-price {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-controls button {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+#cartSummary {
+  background-color: #e9ecef;
+  padding: 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.navbar-brand {
+  cursor: pointer;
+}
+
+.btn-outline-info,
+.btn-outline-warning {
+  position: relative;
+}
+
+.btn-outline-info span,
+.btn-outline-warning span {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.favorite-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #dee2e6;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background-color: #fff;
+}
+
+.d-none {
+  display: none !important;
+}
+
+/* Search Bar Styling */
+#searchForm {
+  gap: 10px;
+  align-items: center;
+}
+
+#searchTypeBtn {
+  min-width: 180px;
+  white-space: nowrap;
+}
+
+.dropdown-menu a {
+  cursor: pointer;
+}
+
+.dropdown-menu a:hover {
+  background-color: #e9ecef;
+}
+
+#searchInput {
+  min-width: 300px;
+}
+
+@media (max-width: 768px) {
+  #searchForm {
+    flex-wrap: wrap;
+  }
+
+  #searchInput {
+    min-width: 100%;
+  }
+
+  #searchTypeBtn {
+    min-width: 100%;
+  }
+}
+
+/* ============================================== */
+.signup-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+.signup-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.signup-header h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* ======================================== */
+.login-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.login-header h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+.form-control:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+/* ======================================== */
+
+.favorites-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+}
+.favorites-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #dee2e6;
+}
+.favorites-header h1 {
+  margin: 0;
+}
+
+/* ======================================== */
+
+.cart-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 30px;
+}
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #dee2e6;
+}
+.cart-header h1 {
+  margin: 0;
+}

@@ -1,0 +1,150 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Shop</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="container-fluid">
+        <nav class="navbar bg-body-tertiary">
+          <div class="container-fluid">
+            <p class="navbar-brand" href="./index.html">
+              <img
+                src="./images/logo-shop.jpg"
+                alt="Logo"
+                width="30"
+                height="24"
+                class="d-inline-block align-text-top"
+              />
+              Osama Shop
+            </p>
+            <div class="d-flex align-items-center gap-2">
+              <div id="userInfo" class="me-3"></div>
+              <button
+                class="btn btn-outline-info me-2"
+                id="favoritesBtn"
+                onclick="window.location.href = './favorites.html'"
+                style="display: none"
+              >
+                <i class="bi bi-heart-fill"></i>
+                <span id="favoritesCount">0</span>
+              </button>
+              <button
+                class="btn btn-outline-warning me-2"
+                id="cartBtn"
+                onclick="window.location.href = './cart.html'"
+                style="display: none"
+              >
+                <i class="bi bi-cart3"></i>
+                <span id="cartCount">0</span>
+              </button>
+              <button
+                class="btn btn-outline-success me-2"
+                type="button"
+                id="loginBtnHeader"
+                onclick="window.location.href = './login.html'"
+              >
+                Login
+              </button>
+              <button
+                class="btn btn-outline-secondary"
+                type="button"
+                id="signupBtnHeader"
+                onclick="window.location.href = './signup.html'"
+              >
+                Sign Up
+              </button>
+              <button
+                class="btn btn-outline-danger"
+                type="button"
+                id="logoutBtn"
+                style="display: none"
+              >
+                Logout
+              </button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container mt-4">
+        <nav class="navbar p-3 rounded">
+          <form class="d-flex w-100" role="search" id="searchForm">
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-secondary dropdown-toggle"
+                type="button"
+                id="searchTypeBtn"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Product Name
+              </button>
+              <ul class="dropdown-menu" aria-labelledby="searchTypeBtn">
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="#"
+                    onclick="setSearchType('name')"
+                    >Search By Product Name</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="#"
+                    onclick="setSearchType('category')"
+                    >Search By Category</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <input
+              class="form-control flex-grow-1 mx-3"
+              type="search"
+              id="searchInput"
+              placeholder="Search for products..."
+              aria-label="Search"
+            />
+
+            <button class="btn btn-success" type="submit">Search</button>
+          </form>
+        </nav>
+      </div>
+    </main>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 border-bottom pb-3">Our Products</h2>
+
+        <div
+          class="row row-cols-1 row-cols-md-3 g-4"
+          id="productsContainer"
+        ></div>
+      </div>
+    </section>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
